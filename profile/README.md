@@ -1,7 +1,3 @@
-<p align="left">
-  <img src="./4RC-icon.png" alt="4RC" width="56" />
-</p>
-
 # 4RC — PC Parts Storefront, PC Builder & Order Management System
 
 Built by **Group 56** for **COMP3500SEF (Software Engineering)** · Live at [store.4realcomputer.com](https://store.4realcomputer.com).
