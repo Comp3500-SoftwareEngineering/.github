@@ -1,14 +1,21 @@
 <p align="left">
-  <img src="https://raw.githubusercontent.com/Comp3500-SoftwareEngineering/resourcs-bak/master/4RC-icon.png" alt="4RC" width="56" />
+  <img src="./4RC-icon.png" alt="4RC" width="56" />
 </p>
 
-# COMP3500SEF · Group 56 (4RC)
+# 4RC — PC Parts Storefront, PC Builder & Order Management System
 
-PC parts storefront, PC Builder, and Order Management System ([store.4realcomputer.com](https://store.4realcomputer.com)).
+Built by **Group 56** for **COMP3500SEF (Software Engineering)** · Live at [store.4realcomputer.com](https://store.4realcomputer.com).
 
-| Repository | Purpose |
+## What the project does
+
+- **Storefront & PC Builder**: Browse a static PC parts catalogue, run live compatibility checks (such as CPU/motherboard socket matching), save guest builds locally in IndexedDB, and share builds via stateless URLs without exposing account data.
+- **Customer Accounts & Orders**: Sign in passwordlessly (Google OAuth with PKCE or email OTP), sync saved builds across devices, and place orders with idempotency keys and stock reservation.
+- **Staff Portal & Security**: Role-gated order lifecycle (accept, cancel with idempotent stock release, delete), MFA-protected (`AAL2`/`AAL3`) product and image management, and default-deny JWT verification in the Go API.
+
+## Repositories
+
+| Repository | Contents |
 |---|---|
-| [`website`](https://github.com/Comp3500-SoftwareEngineering/website) | Storefront, PC Builder, Go API, MongoDB & Supabase Auth |
-| [`report`](https://github.com/Comp3500-SoftwareEngineering/report) | Final report (`report.pdf`), evidence, traceability & demo scripts |
-| [`Presentation`](https://github.com/Comp3500-SoftwareEngineering/Presentation) | Final video slides (`Group56_Final_Video.pptx`, `Leon_Presentation.pptx`) |
-| [`resourcs-bak`](https://github.com/Comp3500-SoftwareEngineering/resourcs-bak) | Brand icons, logos, Open Graph assets & backups |
+| [`website`](https://github.com/Comp3500-SoftwareEngineering/website) | Astro frontend, Go REST API, MongoDB models, Supabase Auth & tests |
+| [`report`](https://github.com/Comp3500-SoftwareEngineering/report) | Final report (`report.pdf`), requirements traceability, test evidence & demo scripts |
+| [`Presentation`](https://github.com/Comp3500-SoftwareEngineering/Presentation) | Final presentation slides (`Group56_Final_Video.pptx`, `Leon_Presentation.pptx`) |
